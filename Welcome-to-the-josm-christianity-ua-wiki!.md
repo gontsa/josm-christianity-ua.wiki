@@ -1,5 +1,3 @@
-# Welcome to the josm-christianity-ua wiki!
-
 ## What should be done before installation In the testing mode
 You must clear the cache before using Presets — delete file `*christian-ua.xml` for example `mirror_https___raw.githubusercontent.com_gontsa_josm-christianity-ua_master_christian-ua.xml`
 
